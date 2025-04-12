@@ -1,0 +1,5 @@
+![Welcome to the digital consortium](https://sun9-48.userapi.com/impg/IX-qe8WvJo71lIS0y3KrJXiB0eut2kR7Dz0aeQ/lBC1O_RBtWs.jpg?size=1280x720&quality=95&sign=2499ec58c00ba19b5cd6b70776b1a717&type=album)
+Welcome to the digital consortium, where the boundaries of innovation are blurring, and the future is being shaped here and now. We are not just an association of companies, we are a symphony of talents, technologies and ambitions, striving for the heights of progress.
+
+Our consortium develops solutions that are ahead of time. From artificial intelligence capable of self-learning to blockchain platforms providing unprecedented security and transparency, we are rethinking industries.
+We are creating an ecosystem where ideas circulate freely, where collaboration is the engine of development, and creativity is the compass pointing the way to new horizons. Join us to create the history of the digital age together. Discover a world of limitless possibilities, where every contribution you make is valuable, and every project is a step towards a brighter future.> 
